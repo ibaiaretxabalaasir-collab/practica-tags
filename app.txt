@@ -1,2 +1,3 @@
 Calculadora v1: suma
 resta
+multiplica
